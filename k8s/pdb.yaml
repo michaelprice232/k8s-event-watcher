@@ -1,0 +1,10 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: events-exporter
+  namespace: events-exporter
+spec:
+  maxUnavailable: 1
+  selector:
+    matchLabels:
+      app: events-exporter
